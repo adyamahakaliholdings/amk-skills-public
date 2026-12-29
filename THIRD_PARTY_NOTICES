@@ -1,0 +1,86 @@
+# Third-party notices
+
+The [MIT license](LICENSE) at the top of this repo covers the author's own skills.
+Skills written by other people keep their original licenses. Those licenses and
+their attribution files are inside each skill's folder.
+
+MIT and Apache-2.0 allow redistribution, including in a public repo.
+MIT asks you to keep the copyright notice and the license text.
+Apache-2.0 asks you to keep the license, keep copyright and NOTICE files, and
+say if you changed the files.
+CC BY 4.0 allows redistribution if you give credit.
+GPL-3.0-or-later allows redistribution under the same license; baku keeps that license.
+
+## Third-party skills
+
+| Skills | Upstream | License | Attribution |
+|---|---|---|---|
+| `accessibility-engineering`, `api-and-interface-design`, `browser-testing-with-devtools`, `ci-cd-and-automation`, `code-review-and-quality`, `code-simplification`, `constraint-driven-development`, `context-engineering`, `debugging-and-error-recovery`, `deprecation-and-migration`, `documentation-and-adrs`, `doubt-driven-development`, `frontend-ui-engineering`, `git-workflow-and-versioning`, `idea-refine`, `incremental-implementation`, `interview-me`, `observability-and-instrumentation`, `performance-optimization`, `planning-and-task-breakdown`, `security-and-hardening`, `shipping-and-launch`, `source-driven-development`, `spec-driven-development`, `test-driven-development`, `using-agent-skills` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `core-web-vitals` | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `static-seo` | [aevans-eng/seo-skill](https://github.com/aevans-eng/seo-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `seo-suite` | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT | Keep each skill's license and SOURCE.txt |
+| `job-tailor` | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | MIT | Keep each skill's license and SOURCE.txt |
+| `geo-local-audit` | [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `web-asset-generator` | [alonw0/web-asset-generator](https://github.com/alonw0/web-asset-generator) | MIT | Keep each skill's license and SOURCE.txt |
+| `baku` | [anomalyco/baku](https://github.com/anomalyco/baku) | GPL-3.0-or-later | Keep each skill's license and SOURCE.txt |
+| `claude-automation-recommender` | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `security-audit` | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `competitive-ads-extractor`, `content-research-writer`, `invoice-organizer`, `lead-research-assistant` | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `co-marketing`, `community-marketing`, `directory-submissions`, `events`, `influencer-marketing`, `lead-magnets`, `link-building`, `marketing-loops`, `public-relations`, `sms` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | Keep each skill's license and SOURCE.txt |
+| `ponytail`, `ponytail-audit`, `ponytail-debt`, `ponytail-review` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | Keep each skill's license and SOURCE.txt |
+| `front-a11y`, `front-refactor`, `front-review` | [Effeilo/claude-code-frontend-skills](https://github.com/Effeilo/claude-code-frontend-skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `animate`, `animate-expo`, `animation-performance`, `animation-vocabulary`, `apple-design`, `ask-emil`, `ask-sonner`, `break-ui`, `choreograph`, `emil-design-eng`, `find-animation-opportunities`, `fix-layout-shift`, `gestures`, `improve-animations`, `learn-taste`, `mobile-native`, `pick-ui-library`, `remove-animations`, `review-animations`, `write-swift` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `email-html-mjml` | [framix-team/skill-email-html-mjml](https://github.com/framix-team/skill-email-html-mjml) | MIT | Keep each skill's license and SOURCE.txt |
+| `office-edit` | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `stitch-code-to-design`, `stitch-design-md`, `stitch-enhance-prompt`, `stitch-extract-design-md`, `stitch-extract-static-html`, `stitch-generate-design`, `stitch-loop`, `stitch-manage-design-system`, `stitch-react-components`, `stitch-react-native`, `stitch-react-vite-dashboard`, `stitch-remotion`, `stitch-shadcn-ui`, `stitch-site-md`, `stitch-taste-design`, `stitch-upload-to-stitch` | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `modern-web-guidance` | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video`, `style-sampling` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `frontend-design-anchors` | [Ilm-Alan/frontend-design](https://github.com/Ilm-Alan/frontend-design) | MIT | Keep each skill's license and SOURCE.txt |
+| `founder-board`, `founder-brand`, `founder-cfo`, `founder-competitors`, `founder-consumer`, `founder-launch`, `founder-marketing`, `founder-offer`, `founder-ops`, `founder-plan`, `founder-pricing` | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `ig-audit`, `ig-caption`, `ig-carousel`, `ig-comment`, `ig-dm`, `ig-human`, `ig-plan`, `ig-profile`, `ig-reel`, `ig-reply`, `ig-repurpose`, `ig-story`, `ig-viral` | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `replica-architect`, `replica-backend`, `replica-brand`, `replica-build`, `replica-deploy`, `replica-design`, `replica-diff`, `replica-entrepreneur`, `replica-launch`, `replica-recon`, `replica-test` | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `grill-with-ui` | [jasonku09/grill-with-ui](https://github.com/jasonku09/grill-with-ui) | MIT | Keep each skill's license and SOURCE.txt |
+| `awwwards`, `jury` | [juliobsz/skills](https://github.com/juliobsz/skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `caveman` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Apache-2.0 or MIT | Keep each skill's license and SOURCE.txt |
+| `logo-design` | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `obsidian-markdown` | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `brag` | [latent-spaces/brag](https://github.com/latent-spaces/brag) | MIT | Keep each skill's license and SOURCE.txt |
+| `lighthouse-static-html` | [LEO0331/lighthouse-skill-pack](https://github.com/LEO0331/lighthouse-skill-pack) | MIT | Keep each skill's license and SOURCE.txt |
+| `earshot` | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | MIT | Keep each skill's license and SOURCE.txt |
+| `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `frontend-slides` | [LydiaDSP/frontend-slides](https://github.com/LydiaDSP/frontend-slides) | MIT | Keep each skill's license and SOURCE.txt |
+| `ask-matt`, `code-review`, `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `grill-me`, `grill-with-docs`, `grilling`, `handoff`, `implement`, `implement-spec`, `improve-codebase-architecture`, `mp-code-review`, `mp-prototype`, `pocock-tdd`, `pocock-teach`, `pr`, `prototype`, `research`, `retro`, `setup-matt-pocock-skills`, `tdd`, `to-questionnaire`, `to-spec`, `to-tickets`, `triage`, `wait-what`, `wayfinder`, `wizard`, `writing-for-agents` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `astryx` | [meta/astryx](https://github.com/meta/astryx) | MIT | Keep each skill's license and SOURCE.txt |
+| `scroll-craft` | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | MIT | Keep each skill's license and SOURCE.txt |
+| `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | Keep each skill's license and SOURCE.txt |
+| `verification-before-completion` | [obra/superpowers](https://github.com/obra/superpowers) | MIT | Keep each skill's license and SOURCE.txt |
+| `planning-with-files` | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | MIT | Keep each skill's license and SOURCE.txt |
+| `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `autorun-in-forma`, `framing-in-forma`, `ideating-in-forma`, `log-in-forma`, `status-in-forma`, `thinking-in-forma`, `user-testing-in-forma`, `wireframing-in-forma` | [rodh/Forma](https://github.com/rodh/Forma) | MIT | Keep each skill's license and SOURCE.txt |
+| `graphify` | [safishamsi/graphify](https://github.com/safishamsi/graphify) | Apache-2.0 or MIT | Keep each skill's license and SOURCE.txt |
+| `scrapecreators-api` | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | MIT | Keep each skill's license and SOURCE.txt |
+| `orca-cli`, `orca-computer-use`, `orca-per-workspace-env`, `orchestration` | [stablyai/orca](https://github.com/stablyai/orca) | MIT | Keep each skill's license and SOURCE.txt |
+| `craft-anything` | [storytold/craft-anything](https://github.com/storytold/craft-anything) | Apache-2.0 or MIT | Keep each skill's license and SOURCE.txt |
+| `agent-browser` | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Apache-2.0 | Keep each skill's license and SOURCE.txt |
+| `web-design-guidelines` | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | MIT | Keep each skill's license and SOURCE.txt |
+| `forma-3d` | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | MIT | Keep each skill's license and SOURCE.txt |
+| `algorithmic-art`, `brand-guidelines`, `canvas-design`, `docx`, `internal-comms`, `learn`, `mcp-builder`, `pdf`, `pptx`, `skill-creator`, `slack-gif-creator`, `theme-factory`, `web-artifacts-builder`, `xlsx` | anthropics/skills | Apache-2.0 | Keep LICENSE.txt |
+| `architect`, `arena`, `automate-me`, `benchmark-checklist`, `blast-radius`, `bro`, `correct`, `create-formal-verification-skill`, `create-verification-skill`, `figure-it-out`, `how`, `in-your-own-words`, `interrogate`, `ketchup`, `ketchup-video`, `maintain-formal-verification-skill`, `maintain-verification-skill`, `make-bot-ui`, `no-comments`, `no-prose`, `poteto-help`, `poteto-mode`, `principle-attack-the-premise`, `principle-boundary-discipline`, `principle-build-the-lever`, `principle-encode-lessons-in-structure`, `principle-exhaust-the-design-space`, `principle-experience-first`, `principle-explain-the-number`, `principle-fix-root-causes`, `principle-foundational-thinking`, `principle-guard-the-context-window`, `principle-laziness-protocol`, `principle-make-operations-idempotent`, `principle-migrate-callers-then-delete-legacy-apis`, `principle-minimize-reader-load`, `principle-model-the-domain`, `principle-never-block-on-the-human`, `principle-outcome-oriented-execution`, `principle-prove-it-works`, `principle-redesign-from-first-principles`, `principle-separate-before-serializing-shared-state`, `principle-sequence-verifiable-units`, `principle-subtract-before-you-add`, `principle-test-behavior-not-implementation`, `principle-type-system-discipline`, `pstack-tdd`, `recall`, `reflect`, `reframe`, `setup-pstack`, `sharpen`, `show-me-your-work`, `statechart`, `swarm`, `teach`, `technical-writing`, `typescript-best-practices`, `unslop-writing`, `why` | backnotprop/pstack | MIT | Keep LICENSE and SOURCE.txt |
+| `gsap-core`, `gsap-frameworks`, `gsap-performance`, `gsap-plugins`, `gsap-react`, `gsap-scrolltrigger`, `gsap-timeline`, `gsap-utils` | greensock/gsap-skills | MIT | Keep the license line |
+| `unslop` | heydamir/unslop | CC-BY-4.0 | Keep LICENSE |
+| `reverse-engineer-anything` | morluto/rea | MIT | Keep LICENSE |
+| `last30days` | mvanhorn/last30days-skill | MIT | Keep the license line |
+| `hallmark` | Nutlope/hallmark | MIT | Keep LICENSE |
+| `comment-mining`, `i-have-adhd`, `transcript-intelligence`, `ux-heuristics` | Stated in the skill | MIT | Keep the license line |
+| `design-taste` | Stated in the skill | MIT AND Apache-2.0 | Keep LICENSE, LICENSES |
+| `egm-lite`, `gemini-deep-research`, `gemini-frontend-design` | Stated in the skill | Apache-2.0 | Keep the license line |
+| `humanizer`, `prompt-master`, `reanimate` | Stated in the skill | MIT | Keep LICENSE |
+| `ux-designer` | szilu/ux-designer-skill | MIT | Keep LICENSE |
+| `roblox-animation-vfx`, `roblox-audio`, `roblox-building`, `roblox-camera`, `roblox-performance`, `roblox-publish-checklist`, `roblox-ui` | TabooHarmony/roblox-brain | MIT | Keep LICENSE and SOURCE.txt |
+
+## Author's own skills
+
+These skills were written by the author or the author's helpers, with no upstream
+copy identified. They are covered by the top-level MIT license.
+
+`adr`, `agent-checklist`, `agent-reach`, `ambient-video-post`, `app-studio`, `operations-app-update`, `app-permission-check`, `purchase-order-intake`, `artifact-brand-kit`, `artifact-qa`, `artifacts`, `big-three`, `big-three-loop`, `big-three-review`, `blindspots`, `bot-builder`, `browser-game-studio`, `chainlogic`, `checklist`, `cite`, `compare`, `critique`, `debug`, `deepdive`, `deepthink`, `design-kits`, `diff-review`, `director-view`, `drive-doc-editor`, `eli5`, `fast-doc-export`, `ghost`, `gmail-connector-drafts`, `goal-card-loop`, `howdoiknow`, `hyperframes-motion-video`, `install-skill-from-github`, `invert`, `job-quirks`, `json`, `keep-router`, `l99`, `lead-finder`, `mac-save`, `minecraft-mod-studio`, `mirror`, `model-delegate`, `money-invariants`, `morning-check`, `nofilter`, `ooda`, `orca-bridge`, `pdf-text-extract`, `persona`, `phone`, `pi-file-drop`, `premortem`, `punch`, `raw`, `redteam`, `refactor`, `research-handoff`, `rootcause`, `personal-autonomy-mode`, `scope`, `second-brain-notes`, `shipit`, `short-video-ffmpeg`, `site-edit`, `skeptic`, `skill-brain`, `skill-upkeep`, `sourcing-rfq`, `spec`, `steelman`, `student-paper`, `team-memory`, `test-our-apps`, `testit`, `tldr`, `tradeoffs`, `trim`, `truck-eval`, `ultrathink`, `unpack`, `ux`, `verify-needs-me`, `verify-safety-gate`, `web-research-lean`, `worstcase`, `game-lane-brief`, `game-milestone-check`, `game-milestone-review`, `game-proxy-check`, `game-release-steward`, `youtube-view`, `youtube-watch`

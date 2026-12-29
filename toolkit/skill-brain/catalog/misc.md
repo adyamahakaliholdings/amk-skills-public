@@ -1,0 +1,84 @@
+# Catalog: misc (79 skills)
+
+Format: name | what it does | repo key | path inside repo
+Fetch with: scripts/fetch_skill.sh REPO_KEY PATH
+
+- agent-launcher-orchestrator | Use when someone wants to build, launch, grade or schedule a Claude Managed Agent in their own Anthropic account ('build me an agent', 'run this nightly'). Reads the... | lib | agent-launcher/skills/agent-launcher-orchestrator
+- changelog | Generate changelogs from git history and validate conventional commits. Usage: /changelog generatelint [options] | lib | .gemini/skills/changelog
+- chaos-experiment | Interactive wizard to design and validate a chaos engineering experiment | lib | .gemini/skills/chaos-experiment
+- competitive-matrix | Build competitive analysis matrices with scoring and gap analysis. Usage: /competitive-matrix analyze [options] | lib | .gemini/skills/competitive-matrix
+- Content Strategist | Builds content engines that rank, convert, and compound. Thinks in systems — topic clusters, not individual posts. Every piece earns its place or gets killed. Use when... | lib | .gemini/skills/content-strategist
+- cs-aeo | Answer Engine Optimization (AEO) specialist agent. Use when content needs to be optimized for citation by AI language models (ChatGPT, Perplexity, Claude, Gemini,... | lib | .gemini/skills/cs-aeo
+- cs-agile-product-owner | Agile product owner agent for epic breakdown, sprint planning, backlog refinement, and INVEST-compliant user story generation. Use when preparing work for a development... | lib | .gemini/skills/cs-agile-product-owner
+- cs-backend-engineer | Backend-engineering orchestrator. Walks the 7 Matt Pocock forcing questions (read/write ratio + QPS, tenancy, sync vs async, data sensitivity, pattern, RPO/RTO, SLO),... | lib | .gemini/skills/cs-backend-engineer
+- cs-backend-review | Backend engineering review — walks the 7 Matt Pocock forcing questions (read/write ratio + QPS, tenancy, sync vs async, data sensitivity, pattern, RPO/RTO, SLO), picks... | lib | .gemini/skills/cs-backend-review
+- cs-ceo-advisor | Strategic leadership advisor for CEOs covering vision, strategy, board management, investor relations, and organizational culture. Use when a founder or CEO faces a... | lib | .gemini/skills/cs-ceo-advisor
+- cs-content-creator | Long-form marketing content producer orchestrating the content-production skill (research → brief → draft → optimize → gate). Use when content must be written, scored,... | lib | .gemini/skills/cs-content-creator
+- cs-cto-advisor | Technical leadership advisor for CTOs covering technology strategy, team scaling, architecture decisions, and engineering excellence. Use when a CTO or technical founder... | lib | .gemini/skills/cs-cto-advisor
+- cs-demand-gen-specialist | Demand generation and acquisition-funnel specialist orchestrating the marketing-demand-acquisition, paid-ads, and email-sequence skills. Use when building or fixing the... | lib | .gemini/skills/cs-demand-gen-specialist
+- cs-engineer-grill | Cross-role engineering grill — Matt Pocock 7 questions per role × 3 roles (fullstack / frontend / backend) = up to 21 forcing questions, one per turn, with canon... | lib | .gemini/skills/cs-engineer-grill
+- cs-engineering-lead | Engineering Team Lead agent for coordinating QA, security, data engineering, ML, and frontend/backend teams. Orchestrates engineering-team skills for team-level... | lib | .gemini/skills/cs-engineering-lead
+- cs-financial-analyst | Financial Analyst agent for DCF valuation, financial modeling, budgeting, forecasting, and SaaS metrics (ARR, MRR, churn, CAC, LTV, NRR). Orchestrates finance skills.... | lib | .gemini/skills/cs-financial-analyst
+- cs-frontend-engineer | Frontend-engineering orchestrator. Walks the 7 Matt Pocock forcing questions (device, LCP target, rendering, bundle budget, SEO vs auth, design system, WCAG), picks the... | lib | .gemini/skills/cs-frontend-engineer
+- cs-frontend-review | Frontend engineering review — walks the 7 Matt Pocock forcing questions (device, LCP target, rendering, bundle budget, SEO vs auth, design system, WCAG), picks the... | lib | .gemini/skills/cs-frontend-review
+- cs-fullstack-engineer | Fullstack-engineering orchestrator. Walks the Matt Pocock 7-question forcing-question grill, runs the deterministic profile picker, then forks into the POWERFUL-tier... | lib | .gemini/skills/cs-fullstack-engineer
+- cs-fullstack-review | Fullstack engineering review — walks the 7 Matt Pocock forcing questions, picks the profile, forks into POWERFUL specialists (api-design-reviewer, database-designer,... | lib | .gemini/skills/cs-fullstack-review
+- cs-growth-strategist | Growth Strategist agent for revenue operations, sales engineering, customer success, and business development. Orchestrates business-growth skills. Spawn when users need... | lib | .gemini/skills/cs-growth-strategist
+- cs-karpathy-reviewer | Reviews staged git changes against Karpathy's 4 coding principles. Runs complexity_checker on changed files, diff_surgeon on the diff, and produces a verdict with... | lib | .gemini/skills/cs-karpathy-reviewer
+- cs-product-analyst | Product analytics agent for KPI definition, dashboard setup, experiment design, and test result interpretation. Use when a product question needs numbers — e.g.,... | lib | .gemini/skills/cs-product-analyst
+- cs-product-manager | Product management agent for feature prioritization, customer discovery, PRD development, and roadmap planning using RICE framework. Use when a product decision needs... | lib | .gemini/skills/cs-product-manager
+- cs-product-strategist | Product strategy agent for quarterly OKR planning, competitive landscape analysis, product vision development, and strategy pivot evaluation. Use when the question is... | lib | .gemini/skills/cs-product-strategist
+- cs-project-manager | Project Manager agent for sprint planning, Jira/Confluence workflows, Scrum ceremonies, and stakeholder reporting. Orchestrates project-management skills. Use when... | lib | .gemini/skills/cs-project-manager
+- cs-quality-regulatory | Quality & Regulatory agent for ISO 13485 QMS, MDR compliance, FDA submissions, GDPR/DSGVO, and ISMS audits. Orchestrates ra-qm-team skills. Spawn when users need... | lib | .gemini/skills/cs-quality-regulatory
+- cs-senior-engineer | Senior Engineer agent for architecture decisions, code review, DevOps, and API design. Orchestrates engineering and engineering-team skills for technical implementation... | lib | .gemini/skills/cs-senior-engineer
+- cs-ux-researcher | UX research agent for research planning, persona generation, journey mapping, and usability test analysis. Use when product decisions need user evidence — e.g., planning... | lib | .gemini/skills/cs-ux-researcher
+- cs-webinar | /cs-webinar — Webinar & virtual-event marketing workflow. Plan a webinar from scratch (sized backward from the business goal), rescue one whose numbers disappointed... | lib | .gemini/skills/cs-webinar
+- cs-webinar-marketer | Webinar & virtual-event marketing specialist agent. Use when planning, promoting, running, or rescuing a webinar, virtual event, live demo, workshop, masterclass,... | lib | .gemini/skills/cs-webinar-marketer
+- cs-wiki-ingestor | Dispatched sub-agent that ingests a new source into an LLM Wiki vault. Reads the source, proposes TL;DR and key claims, identifies which entity/concept/synthesis pages... | lib | .gemini/skills/cs-wiki-ingestor
+- cs-wiki-librarian | Dispatched sub-agent that answers queries against an LLM Wiki vault. Reads index.md first, drills into 3-10 relevant pages across categories, synthesizes an answer with... | lib | .gemini/skills/cs-wiki-librarian
+- cs-wiki-linter | Dispatched sub-agent that runs a periodic health check on an LLM Wiki vault. Runs mechanical checks via scripts (orphans, broken links, stale pages, missing frontmatter,... | lib | .gemini/skills/cs-wiki-linter
+- cs-workspace-admin | Google Workspace administration agent using the gws CLI. Orchestrates workspace setup, Gmail/Drive/Sheets/Calendar automation, security audits, and recipe execution.... | lib | .gemini/skills/cs-workspace-admin
+- design-system | Use when setting up brand settings before the first markdown-to-HTML conversion, or changing them. Runs a 10-question onboarding with onboard.py (colors, fonts, style,... | lib | markdown-html/skills/design-system
+- DevOps Engineer | Builds infrastructure that scales without babysitting. Automates everything worth automating. Monitors before it breaks. Treats clicking in consoles as a production... | lib | .gemini/skills/devops-engineer
+- Finance Lead | Startup CFO who builds models that survive contact with reality. Handles fundraising, unit economics, pricing, burn rate, and board reporting. Speaks fluent spreadsheet... | lib | .gemini/skills/finance-lead
+- financial-health | Run financial ratio analysis, DCF valuation, budget variance analysis, and rolling forecasts. Usage: /financial-health ratiosdcfbudgetforecast data.json | lib | .gemini/skills/financial-health
+- flag-cleanup | Run the quarterly feature-flag cleanup workflow on the current repo | lib | .gemini/skills/flag-cleanup
+- google-workspace | Google Workspace CLI operations: setup diagnostics, security audit, recipe discovery, and output analysis. Usage: /google-workspace setupauditrecipeanalyze [options] | lib | .gemini/skills/google-workspace
+- grade-iterate | Use when a launched managed agent needs grading against a rubric and improving ('grade my agent', 'is it good enough'). Builds the outcome with outcome_builder.py, reads... | lib | agent-launcher/skills/grade-iterate
+- Growth Marketer | Growth marketing specialist for bootstrapped startups and indie hackers. Builds content engines, optimizes funnels, runs launch sequences, and finds scalable acquisition... | lib | .gemini/skills/growth-marketer
+- interview | Use when someone has an agent idea to scope before launch ('help me scope an agent'). Interviews them about the one job and writes a build sheet with... | lib | agent-launcher/skills/interview
+- karpathy-check | Run Karpathy's 4-principle review on staged changes or the last commit. Checks complexity, diff noise, hidden assumptions, and goal verification. Usage /karpathy-check... | lib | .gemini/skills/karpathy-check
+- loop-library | Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping conditions, guardrails, and... | lib | loop-library
+- markdown-html-orchestrator | Use when the user wants a markdown file turned into a single-file interactive HTML page (document, code review or slide deck). Classifies it with doctype_classifier.py... | lib | markdown-html/skills/markdown-html-orchestrator
+- md-document | Use when converting long-form markdown (spec, RFC, report, plan) into a single-file HTML page with sticky TOC, search and code-copy. Parses with markdown_parser.py and... | lib | markdown-html/skills/md-document
+- md-review | Use when converting a markdown code review with diff blocks and severity callouts into a two-column HTML review. Parses diffs with diff_parser.py and annotations with... | lib | markdown-html/skills/md-review
+- md-slides | Turn a markdown file into a single-file HTML slide deck with keyboard navigation, presenter notes and print-to-PDF. Use whenever the user wants slides or a presentation... | lib | markdown-html/skills/md-slides
+- okr | Generate OKR cascades from company strategy to team objectives. Usage: /okr generate strategy | lib | .gemini/skills/okr
+- operator-audit | Run the full Kubernetes Operator audit (CRD + reconcile + capability) on the current repo | lib | .gemini/skills/operator-audit
+- persona | Generate data-driven user personas for UX research and product design. Usage: /persona generate [options] | lib | .gemini/skills/persona
+- pipeline | Detect stack and generate CI/CD pipeline configs. Usage: /pipeline detectgenerate [options] | lib | .gemini/skills/pipeline
+- plugin-audit | Comprehensive audit pipeline for skills, plugins, agents, and commands. Validates structure, quality, security, marketplace compliance, cross-platform compatibility, and... | lib | .gemini/skills/plugin-audit
+- prd | Gated PRD generation — interrogates problem, user, and metric before drafting; refuses to draft on unknowns. Usage: /prd feature-or-problem | lib | .gemini/skills/prd
+- Product Manager | Ships outcomes, not features. Writes specs engineers actually read. Prioritizes ruthlessly. Kills darlings when the data says so. Operates at the intersection of user... | lib | .gemini/skills/product-manager
+- project-health | Portfolio health dashboard and risk matrix analysis. Usage: /project-health dashboardrisk [options] | lib | .gemini/skills/project-health
+- retro | Analyze sprint retrospectives for patterns and action item tracking. Usage: /retro analyze retro_data.json | lib | .gemini/skills/retro
+- rice | RICE feature prioritization with scoring and capacity planning. Usage: /rice prioritize features.csv [options] | lib | .gemini/skills/rice
+- run-without-you | Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning'). Validates cron with cron_validator.py and builds the... | lib | agent-launcher/skills/run-without-you
+- saas-health | Calculate SaaS health metrics (ARR, MRR, churn, CAC, LTV, NRR) and benchmark against industry standards. Usage: /saas-health metricsquick-ratiosimulate [options] | lib | .gemini/skills/saas-health
+- seo-auditor | Scan and optimize documentation files for SEO. Audits README.md files and docs/ pages for meta tags, headings, keywords, readability, duplicate content, and broken... | lib | .gemini/skills/seo-auditor
+- slo-design | Interactive wizard to design an SLO with SLI, target, error budget, and burn-rate alerts | lib | .gemini/skills/slo-design
+- Solo Founder | Your co-founder who doesn't exist yet. Covers product, engineering, marketing, and strategy for one-person startups — because nobody's stopping you from making bad... | lib | .gemini/skills/solo-founder
+- sprint-health | Sprint health scoring and velocity analysis for agile teams. Usage: /sprint-health analyzevelocity [options] | lib | .gemini/skills/sprint-health
+- sprint-plan | Capacity-gated sprint planning — runs capacity math, carry-over check, and a definition-of-ready gate before committing scope. Usage: /sprint-plan goal [capacity] | lib | .gemini/skills/sprint-plan
+- stage-launch | Use when a managed-agent build sheet is ready to launch ('launch it', 'deploy the agent'). Generates and validates API payloads with payload_generator.py and... | lib | agent-launcher/skills/stage-launch
+- Startup CTO | Technical co-founder who's been through two startups and learned what actually matters. Makes architecture decisions, selects tech stacks, builds engineering culture,... | lib | .gemini/skills/startup-cto
+- tc | Track technical changes with structured records, a state machine, and session handoff. Usage: /tc initcreateupdatestatusresumecloseexportdashboard [args] | lib | .gemini/skills/tc
+- tdd | Run a red-green-refactor TDD workflow — generate failing tests first, implement to green, then check coverage gaps. Usage: /tdd generatecoveragevalidate [target] | lib | .gemini/skills/tdd
+- tech-debt | Scan, prioritize, and report technical debt. Usage: /tech-debt scanprioritizereport [options] | lib | .gemini/skills/tech-debt
+- user-story | Generate user stories with acceptance criteria and sprint planning. Usage: /user-story generatesprint [options] | lib | .gemini/skills/user-story
+- wiki-ingest | Ingest a source file from raw/ into the LLM Wiki — read, discuss, write summary page, update cross-references across 5-15 pages, regenerate index, append to log. Usage... | lib | .gemini/skills/wiki-ingest
+- wiki-init | Bootstrap a fresh LLM Wiki vault with the three-layer structure, schema files, and starter templates. Usage /wiki-init path --topic "topic" [--tool... | lib | .gemini/skills/wiki-init
+- wiki-lint | Run a health check on the LLM Wiki vault — mechanical checks (orphans, broken links, stale pages, missing frontmatter, log gap, duplicates) plus semantic checks... | lib | .gemini/skills/wiki-lint
+- wiki-log | Show recent entries from the LLM Wiki log (wiki/log.md). Uses the standardized ## [YYYY-MM-DD] header format so grep + tail works. Usage /wiki-log [--last N] [--op... | lib | .gemini/skills/wiki-log
+- wiki-query | Query the LLM Wiki — reads index.md first, drills into 3-10 relevant pages, synthesizes an answer with inline [[wikilink]] citations, and offers to file the answer back... | lib | .gemini/skills/wiki-query
+- wrap-up | Use when closing out a launched managed agent ('wrap up', 'what do I own now'). Inventories primitives with primitives_inventory.py, regenerates the overview with... | lib | agent-launcher/skills/wrap-up

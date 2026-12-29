@@ -1,0 +1,67 @@
+# Catalog: strategy-leadership (62 skills)
+
+Format: name | what it does | repo key | path inside repo
+Fetch with: scripts/fetch_skill.sh REPO_KEY PATH
+
+- agent-protocol | Use when C-suite advisor agents need to call each other or run a multi-role meeting. Defines invocation syntax, loop prevention, isolation and response formats. | lib | c-level-advisor/skills/agent-protocol
+- arquiteto-de-empresa | Use when a founder wants to document or design a whole company as version-controlled markdown (company as code, a company wiki agents can read, an OKF bundle). Runs a... | lib | c-level-advisor/skills/arquiteto-de-empresa
+- board-deck-builder | Use when building a board deck, investor update or QBR from all C-suite perspectives. Structures the narrative and how to deliver bad news. | lib | c-level-advisor/skills/board-deck-builder
+- board-meeting | Use for /c-level-agents:boardroom or a strategic question that needs a structured multi-executive deliberation. Runs six phases: context, isolated C-suite views, critic,... | lib | c-level-advisor/skills/board-meeting
+- board-prep | Use before a board meeting, investor update or fundraising pitch where the numbers will be challenged. Drills numbers cold, anticipates the hard questions and builds a... | lib | c-level-advisor/executive-mentor/skills/board-prep
+- boardroom | Use for /c-level-agents:boardroom, or a decision spanning several executive domains (a pricing change, raise vs cut). Runs a 6-phase C-suite deliberation and writes a... | lib | c-level-agents/skills/boardroom
+- brief | Use for /c-level-agents:brief, or to frame a strategic question (options, assumptions, success criteria) as a one-page brief before deliberation. | lib | c-level-agents/skills/brief
+- c-level-agents | Use when the founder wants a virtual executive team or a /c-level-agents command. Lists the 13 C-suite agents and 21 commands and routes multi-role decisions. | lib | c-level-agents/skills/c-level-agents
+- c-level-skills | Find which C-level advisor fits a question: 14 C-suite roles, board meetings, culture, M&A. Use whenever the user asks which advisor to use. | lib | c-level-advisor/skills/c-level-skills
+- caio-review | Use for /c-level-agents:caio-review, or to challenge a plan involving AI (no eval set, API vs fine-tune vs self-host, EU AI Act class). | lib | c-level-agents/skills/caio-review
+- cco-review | Challenge a churn, retention, segment or CS hiring plan. Use whenever asked or /c-level-agents:cco-review. | lib | c-level-agents/skills/cco-review
+- cdo-review | Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data monetization. | lib | c-level-agents/skills/cdo-review
+- ceo-advisor | Advice for a CEO or founder on running the company: board and investor trouble, raise or cut, strategy bets, org and culture. Load whenever the user speaks as CEO or... | lib | c-level-advisor/skills/ceo-advisor
+- cfo-advisor | Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. Load whenever the user asks how long the cash lasts, if burn is too high,... | lib | c-level-advisor/skills/cfo-advisor
+- cfo-review | Challenge a plan that spends real money: hiring wave, raise, channel budget. Use whenever asked or /c-level-agents:cfo-review. | lib | c-level-agents/skills/cfo-review
+- challenge | Pre-mortem a plan: assume it failed in 12 months and work back to the assumptions, dependencies and execution risks. Use whenever the user will commit serious resources... | lib | c-level-advisor/executive-mentor/skills/challenge
+- change-management | Use when rolling out a reorg, pivot, tool switch, leadership change or product kill. Plans it with ADKAR, communication templates and resistance patterns. | lib | c-level-advisor/skills/change-management
+- chief-ai-officer-advisor | Use for AI strategy decisions: API vs fine-tune vs build, EU AI Act or US state risk classification, when self-hosting pays off, or AI hiring order. Runs... | lib | c-level-advisor/skills/chief-ai-officer-advisor
+- chief-customer-officer-advisor | Use for retention strategy, customer segmentation or CS team sizing decisions (GRR vs NRR, churn causes, pooled vs named CSMs). Runs retention_decomposition_analyzer.py,... | lib | c-level-advisor/skills/chief-customer-officer-advisor
+- chief-data-officer-advisor | Use for data strategy decisions: training models on customer data, warehouse vs lakehouse vs mesh, valuing data for a raise or M&A, or data hiring order. Runs... | lib | c-level-advisor/skills/chief-data-officer-advisor
+- chief-of-staff | Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board meeting convened. Loads company context, synthesizes... | lib | c-level-advisor/skills/chief-of-staff
+- chro-advisor | People strategy: hiring plans, comp bands, org structure, performance, retention. Use whenever the user asks who to hire, what to pay, how to structure teams or why... | lib | c-level-advisor/skills/chro-advisor
+- ciso-advisor | Use for security leadership decisions: a security program, budget justification in dollars, SOC 2 vs ISO 27001 vs HIPAA roadmap, or board security reporting. Quantifies... | lib | c-level-advisor/skills/ciso-advisor
+- ciso-review | Challenge a plan touching customer data, compliance or prod access. Use when asked or /c-level-agents:ciso-review. | lib | c-level-agents/skills/ciso-review
+- cmo-advisor | Marketing leadership: positioning, product-led vs sales-led vs community-led growth, budget split across channels, marketing team design. Use whenever the user asks how... | lib | c-level-advisor/skills/cmo-advisor
+- cmo-review | Use for /c-level-agents:cmo-review, or to challenge positioning, ICP, messaging or channel mix before a launch. | lib | c-level-agents/skills/cmo-review
+- company-os | Use when choosing or setting up how the company runs: EOS, Scaling Up or OKRs, accountability chart, scorecard, meeting rhythm, quarterly rocks. | lib | c-level-advisor/skills/company-os
+- competitive-intel | Use for competitor analysis, battlecards, win/loss review or positioning against alternatives. Builds a tracking system that feeds positioning, sales and roadmap. | lib | c-level-advisor/skills/competitive-intel
+- context-engine | Use when starting a C-suite advisor session, when company context is missing or older than 90 days, or before company data goes to an external service. Loads and... | lib | c-level-advisor/skills/context-engine
+- coo-advisor | Use for operations leadership: process design, OKR execution, operating cadence, bottlenecks or scaling playbooks. Tracks OKRs with okr_tracker.py and analyzes... | lib | c-level-advisor/skills/coo-advisor
+- cpo-advisor | Product leadership: PMF measurement, product vision, portfolio investment, product org design, board product reporting. Use whenever the user asks if they have PMF or... | lib | c-level-advisor/skills/cpo-advisor
+- cpo-review | Challenge a roadmap, PMF claim or feature kill. Use whenever asked or /c-level-agents:cpo-review. | lib | c-level-agents/skills/cpo-review
+- cro-advisor | Use for B2B revenue leadership: forecasting, quotas, sales model, NRR and churn, pricing or sales capacity. Forecasts with revenue_forecast_model.py and analyzes churn... | lib | c-level-advisor/skills/cro-advisor
+- cro-review | Challenge a forecast, win-rate drop or sales hires. Use whenever asked or /c-level-agents:cro-review. | lib | c-level-agents/skills/cro-review
+- cross-eval | Use for /c-level-agents:cross-eval, or when a high-stakes memo needs independent review by several models before the boardroom. | lib | c-level-agents/skills/cross-eval
+- cs-onboard | Use when setting up the C-suite advisors for the first time, or when company context is missing or stale after a raise or pivot. Interviews the founder across 7... | lib | c-level-advisor/skills/cs-onboard
+- cto-advisor | CTO decisions: tech debt, architecture direction, scaling the engineering team, technology evaluation, DORA metrics. Use whenever the user asks whether to rewrite, how... | lib | c-level-advisor/skills/cto-advisor
+- cto-review | Challenge an architecture bet, 10x scaling plan or rebuild vs buy. Use whenever asked or /c-level-agents:cto-review. | lib | c-level-agents/skills/cto-review
+- culture-architect | Use when defining company values, turning them into behaviors, assessing culture health or designing rituals. Treats culture as operating behavior, not posters. | lib | c-level-advisor/skills/culture-architect
+- decide | Use for /c-level-agents:decide, or right after the founder approves a boardroom memo, to log it as a durable decision. | lib | c-level-agents/skills/decide
+- decision-logger | Use when logging a decision after a board meeting, reviewing past decisions or checking overdue actions. Keeps raw transcripts and approved decisions separately with... | lib | c-level-advisor/skills/decision-logger
+- execute | Use for /c-level-agents:execute, or to turn an approved decision into a 90-day plan with weekly milestones and owners. | lib | c-level-agents/skills/execute
+- executive-mentor | Use when a founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or an honest post-mortem. Adversarial thinking... | lib | c-level-advisor/executive-mentor/skills/executive-mentor
+- founder-coach | Use when a founder is the bottleneck, can't delegate, is burning out or is moving from IC to CEO. Covers delegation, energy and calendar audits, blind spots and... | lib | c-level-advisor/skills/founder-coach
+- founder-mode | Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet. Sends it to the right C-suite advisor or the boardroom. | lib | c-level-agents/skills/founder-mode
+- freeze | Use for /c-level-agents:freeze, or to put a cooling-off lock on an irreversible decision made under pressure. | lib | c-level-agents/skills/freeze
+- gc-review | Use for /c-level-agents:gc-review, or to challenge a term sheet, customer MSA, IP assignment or regulatory exposure before signing. | lib | c-level-agents/skills/gc-review
+- general-counsel-advisor | Legal review of contracts and term sheets (MSA, SaaS, NDA, DPA, employment), IP strategy and regulatory exposure (HIPAA, GDPR, FDA, fintech). Use whenever the user asks... | lib | c-level-advisor/skills/general-counsel-advisor
+- hard-call | Use for a decision where every option hurts (layoff vs down round, killing a loved product). Runs 10/10/10 and regret minimization. | lib | c-level-advisor/executive-mentor/skills/hard-call
+- internal-narrative | Use when preparing an all-hands, investor update, recruiting pitch or crisis message, or when stories told to different audiences drift apart. Keeps one company story... | lib | c-level-advisor/skills/internal-narrative
+- intl-expansion | Use when expanding to a new country: market selection, entry mode, localization, regulation and regional go-to-market. | lib | c-level-advisor/skills/intl-expansion
+- ma-playbook | Buy a company or sell yours: diligence, valuation, terms, integration. Use whenever M&A or an exit comes up. | lib | c-level-advisor/skills/ma-playbook
+- office-hours | Founder advice after six YC-style questions. Use whenever a founder is stuck or unsure what to ask, or /c-level-agents:office-hours. | lib | c-level-agents/skills/office-hours
+- onboard | Use for /cs-onboard, or when the virtual C-suite lacks company context. Interviews the founder and writes ~/.claude/company-context.md. | lib | c-level-agents/skills/onboard
+- org-health-diagnostic | Use for a whole-company health check before a board review or when functions seem at risk. Scores 8 dimensions on a traffic light with health_scorer.py. | lib | c-level-advisor/skills/org-health-diagnostic
+- post-mortem | Use for /c-level-agents:post-mortem, or when a decision hits its 90-day review or kill criteria. Scores it against the original assumptions and dissent. | lib | c-level-agents/skills/post-mortem
+- postmortem | Use after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register. | lib | c-level-advisor/executive-mentor/skills/postmortem
+- scenario-war-room | Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions. Models cascading scenarios with scenario_modeler.py. | lib | c-level-advisor/skills/scenario-war-room
+- strategic-alignment | Use when teams pull in different directions, OKRs don't connect or departments optimize locally. Maps the strategy cascade and finds orphan goals and silos with... | lib | c-level-advisor/skills/strategic-alignment
+- stress-test | Stress-test a plan built on untested assumptions. Use whenever the user bets on a hockey-stick model or long pilot. | lib | c-level-advisor/executive-mentor/skills/stress-test
+- vpe-advisor | Use when delivery is slowing, eng hiring is broken, team structure is unclear or you need to decide when to add an eng manager. Runs delivery_throughput_analyzer.py... | lib | c-level-advisor/skills/vpe-advisor
+- vpe-review | Challenge a plan on delivery speed, eng hiring, team structure or on-call. Use when asked or /c-level-agents:vpe-review. | lib | c-level-agents/skills/vpe-review

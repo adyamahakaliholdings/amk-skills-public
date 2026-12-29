@@ -1,0 +1,3 @@
+Upstream: https://github.com/meta/astryx
+License: MIT
+Copied or adapted into amk-skills. This copy may differ from the upstream version.

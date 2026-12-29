@@ -1,0 +1,32 @@
+# Catalog: product (27 skills)
+
+Format: name | what it does | repo key | path inside repo
+Fetch with: scripts/fetch_skill.sh REPO_KEY PATH
+
+- agile-product-owner | Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a sprint. Generates stories with... | lib | product-team/agile-product-owner/skills/agile-product-owner
+- apple-hig-expert | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, including Liquid Glass, contrast and tap targets. Checks... | lib | product-team/apple-hig-expert/skills/apple-hig-expert
+- atlassian-admin | Use for Atlassian org administration: Jira or Confluence users and groups, permissions, SSO, marketplace apps or security policy. Audits permissions with... | lib | project-management/skills/atlassian-admin
+- atlassian-templates | Use when creating or changing Jira or Confluence templates, blueprints or page layouts for reuse across the org. Scaffolds them with template_scaffolder.py. | lib | project-management/skills/atlassian-templates
+- code-to-prd | Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document pages, fields, routes and endpoints). Maps the code with... | lib | product-team/code-to-prd/skills/code-to-prd
+- competitive-teardown | Deep competitor teardown: pricing, reviews, hiring, SEO, UX, scored across 12 dimensions with SWOT and positioning maps. Use whenever the user asks how they compare to a... | lib | product-team/skills/competitive-teardown
+- confluence-expert | Use when building or restructuring a Confluence space: page hierarchy, permissions, templates, Jira macros or a content audit. Generates structure with... | lib | project-management/skills/confluence-expert
+- design-qa | Use when a UI screen, page or component is about to be called done, handed off or shipped, or when generated UI looks generic or half-finished. Gates the rendered... | lib | product-team/skills/design-qa
+- experiment-designer | Plan A/B tests and product experiments: hypotheses, sample size, priority, reading results. Use whenever the user asks if a test won, how long to run it or what to test. | lib | product-team/skills/experiment-designer
+- jira-expert | Jira setup and queries: JQL, workflows, custom fields, automation, dashboards. Use whenever the user needs a Jira search, filter, dashboard or rule set up, or a workflow... | lib | project-management/skills/jira-expert
+- landing-page-generator | Use when asked for a landing, marketing or campaign page as a Next.js TSX component with Tailwind. Scaffolds it with landing_page_scaffolder.py using PAS, AIDA or BAB... | lib | product-team/skills/landing-page-generator
+- meeting-analyzer | Use when the user shares meeting transcripts (.vtt, .srt, .txt, Otter, Granola, Zoom) or asks how they come across in meetings. Measures speaking ratio, filler words and... | lib | project-management/skills/meeting-analyzer
+- pm-skills | Router for project-management skills: sprints, portfolio health, Jira, Confluence, stakeholder comms, plus a delivery loop. Use whenever a delivery request is unclear... | lib | project-management/skills/pm-skills
+- product-analytics | Use when defining product KPIs, building metric dashboards, running cohort or retention analysis, or interpreting feature adoption trends across product stages. | lib | product-team/skills/product-analytics
+- product-discovery | Validate product ideas: map assumptions, plan discovery sprints, test problem-solution fit. Use whenever the user asks if an idea is worth building. | lib | product-team/skills/product-discovery
+- product-manager-toolkit | PM toolkit: RICE prioritization, customer interview synthesis, PRDs and go-to-market. Use whenever the user asks what to build next, to rank features, write a PRD or sum... | lib | product-team/skills/product-manager-toolkit
+- product-skills | Use when a product request needs routing across the product-team skills (prioritization, OKRs, UX research, experiments, discovery, roadmaps), or to run the continuous... | lib | product-team/skills/product-skills
+- product-strategist | Head of Product: quarterly OKRs cascaded from company to team, product vision, roadmap, team structure. Use whenever the user asks to set OKRs, a vision or roadmap, or... | lib | product-team/skills/product-strategist
+- research-summarizer | Use when summarizing a research paper, article or report, comparing several sources or extracting citations into a brief. Formats with format_summary.py and pulls... | lib | product-team/research-summarizer/skills/research-summarizer
+- roadmap-communicator | Write roadmap narratives, release notes, changelogs, stakeholder updates. Use whenever the user explains plans to execs, engineers or customers. | lib | product-team/skills/roadmap-communicator
+- saas-scaffolder | Use when starting a new SaaS app with auth, database, Stripe billing and a dashboard (Next.js App Router, TypeScript, Tailwind, shadcn/ui, Drizzle). Bootstraps it with... | lib | product-team/skills/saas-scaffolder
+- scrum-master | Use for sprint and team analytics: velocity forecasts, sprint health, retrospectives, burndown or blockers. Forecasts with velocity_analyzer.py (Monte Carlo), scores... | lib | project-management/skills/scrum-master
+- senior-pm | Project and portfolio management for multi-workstream programs: plans, status reports, risk registers, capacity, executive reporting. Use whenever the user asks how a... | lib | project-management/skills/senior-pm
+- spec-to-repo | Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 'generate a starter', 'turn this idea into code', 'bootstrap a... | lib | product-team/skills/spec-to-repo
+- team-communications | Use for any internal communication: 3P updates, weekly or status reports, newsletters, FAQs, incident reports, leadership updates ('write my update'). Drafts it in the... | lib | project-management/skills/team-communications
+- ui-design-system | Use when building a design system: tokens, component docs, responsive scales or developer handoff. Generates tokens with design_token_generator.py. | lib | product-team/skills/ui-design-system
+- ux-researcher-designer | UX research: personas, journey maps, usability test plans, synthesis. Use whenever the user asks who their users are or why they struggle. | lib | product-team/skills/ux-researcher-designer
